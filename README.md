@@ -56,8 +56,13 @@ results/backtest/     the case-study results shown in section 5.1
 tests/
 ```
 
-The risk models built on the same ideas, with an interactive web app and live tracking, are in
-[EVaRia](https://github.com/zahi-glitch/kl-dro-spin-glass).
+## Related projects
+
+- [**EVaRia**](https://github.com/zahi-glitch/kl-dro-spin-glass): the risk models built on these ideas, as a
+  product: exact model-risk bounds on VaR and ES, credit rare-event simulation, robust portfolios, an
+  interactive app and a live paper-trading robot.
+- [**Quantitative risk primer**](https://github.com/zahi-glitch/quant-risk-primer): the finance background in
+  five notebooks on real data, with exercises.
 
 ## References
 
