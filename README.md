@@ -58,8 +58,7 @@ tests/
 
 ## Related projects
 
-- [**EVaRia**](https://github.com/zahi-glitch/kl-dro-spin-glass): the risk models built on these ideas, as a
-  product: exact model-risk bounds on VaR and ES, credit rare-event simulation, robust portfolios, an
+- A [**risk model**](https://github.com/zahi-glitch/kl-dro-spin-glass): exact model-risk bounds on VaR and ES, credit rare-event simulation, robust portfolios, an
   interactive app and a live paper-trading robot.
 - [**Quantitative risk primer**](https://github.com/zahi-glitch/quant-risk-primer): the finance background in
   five notebooks on real data, with exercises.
